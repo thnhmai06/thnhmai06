@@ -15,7 +15,7 @@
 - 📍 I am living and studying in <img src="assets/about/vietnam.png" alt="Vietnam" height="16" width="16" /> **Hanoi, Vietnam**.
 - 🎯 My main interests are <img src="assets/about/software-engineering.png" alt="Software Engineering" height="16" width="16" /> **Software Engineering** and <img src="assets/about/research.png" alt="Research" height="16" width="16" /> **Research**.
 - 👯 I am looking to collaborate on <img src="assets/about/open-source.png" alt="Open cource" height="16" width="16" /> **open-source projects**.
-- 💬 Ask me about <img src="assets/about/ask-me.png" height="16" width="16" /> **everything** *(but not frontend & design)*.
+- 💬 Ask me about <img src="assets/about/ask-me.png" height="16" width="16" /> **everything** *(except frontend)*.
 - ⚡ I accidentally built a <img src="assets/about/game-engine.png" alt="Game engine" height="16" width="16" /> **game engine** while working on [**The Floor is Rhythm**](https://youtu.be/1eFJ12o5hNc).
 
 ## 🌐 Connect With Me
@@ -35,30 +35,23 @@
 <div align="center">
   <h3><i>languages</i></h3>
   <p>
-    <a href="https://wikipedia.org/wiki/Assembly_language" target="_blank" rel="noreferrer"><img src="assets/language/asm.png" alt="Assembly" width="32" height="32"/></a>
-    <a href="https://www.freepascal.org/" target="_blank" rel="noreferrer"><img src="assets/language/pascal.png" alt="Pascal" width="32" height="32"/></a>
     <a href="https://cplusplus.com/" target="_blank" rel="noreferrer"><img src="assets/language/cpp.svg" alt="C++" width="32" height="32"/></a>
     <a href="https://csharp.net/" target="_blank" rel="noreferrer"><img src="assets/language/csharp.png" alt="C#" width="32" height="32"/></a>
     <a href="https://www.java.com/" target="_blank" rel="noreferrer"><img src="assets/language/java.svg" alt="Java" width="32" height="32"/></a>
     <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="assets/language/python.svg" alt="Python" width="32" height="32"/></a>
-    <a href="https://developer.mozilla.org/docs/Web/HTML" target="_blank" rel="noreferrer"><img src="assets/language/html5.svg" alt="HTML" width="32" height="32"/></a>
-    <a href="https://developer.mozilla.org/docs/Web/CSS" target="_blank" rel="noreferrer"><img src="assets/language/css3.svg" alt="CSS" width="32" height="32"/></a>
     <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="assets/language/typescript.svg" alt="TypeScript" width="32" height="32"/></a>
     <a href="https://wikipedia.org/wiki/SQL" target="_blank" rel="noreferrer"><img src="assets/language/sql.png" alt="SQL" width="32" height="32"/></a>
   </p>
 
   <h3><i>software engineering</i></h3>
   <p>
-    <a href="https://react.dev/" target="_blank" rel="noreferrer"><img src="assets/framework/react.svg" alt="React" width="32" height="32"/></a>
-    <a href="https://electronjs.org/" target="_blank" rel="noreferrer"><img src="assets/framework/electron.svg" alt="Electron" width="32" height="32"/></a>
-    <a href="https://tauri.app/" target="_blank" rel="noreferrer"><img src="assets/framework/tauri.svg" alt="Tauri" width="32" height="32"/></a>
-    <a href="https://vite.dev/" target="_blank" rel="noreferrer"><img src="assets/framework/vite.svg" alt="Vite" width="32" height="32"/></a>
     <a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="assets/framework/nodejs.png" alt="Node.js" width="32" height="32"/></a>
     <a href="https://discord.js.org/" target="_blank" rel="noreferrer"><img src="assets/framework/discordjs.svg" alt="Discord.js" width="32" height="32"/></a>
     <a href="https://www.dot.net/" target="_blank" rel="noreferrer"><img src="assets/framework/dotnet.png" alt=".NET" width="32" height="32"/></a>
     <a href="https://www.asp.net/" target="_blank" rel="noreferrer"><img src="assets/framework/asp-net.png" alt="ASP.NET" width="32" height="32"/></a>
     <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="assets/framework/mysql.svg" alt="MySQL" width="32" height="32"/></a>
     <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"><img src="assets/framework/sqlite.svg" alt="SQLite" width="32" height="32"/></a>
+    <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="assets/framework/postgresql.svg" alt="PostgreSQL" width="32" height="32"/></a>
   </p>
   
   <h3><i>AI enginnering & data science</i></h3>
@@ -74,6 +67,7 @@
   <p>
     <a href="https://www.microsoft.com/windows" target="_blank" rel="noreferrer"><img src="assets/tools/windows.png" alt="Windows" width="32" height="32"/></a>
     <a href="https://ubuntu.com/" target="_blank" rel="noreferrer"><img src="assets/tools/ubuntu.png" alt="Ubuntu" width="32" height="32"/></a>
+    <a href="https://cachyos.org/" target="_blank" rel="noreferrer"><img src="assets/tools/cachyos.svg" alt="CachyOS" width="32" height="32"/></a>
     <a href="https://postman.com" target="_blank" rel="noreferrer"><img src="assets/tools/postman.svg" alt="Postman" width="32" height="32"/></a>
     <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="assets/tools/git.svg" alt="Git" width="32" height="32"/></a>
     <a href="https://httptoolkit.com/" target="_blank" rel="noreferrer"><img src="assets/tools/http-toolkit.png" alt="HTTP Toolkit" width="32" height="32"/></a>
@@ -88,13 +82,11 @@
     <a href="https://www.jetbrains.com/pycharm/" target="_blank" rel="noreferrer"><img src="assets/ides/pycharm.svg" alt="PyCharm" width="32" height="32"/></a>
     <a href="https://www.jetbrains.com/idea/" target="_blank" rel="noreferrer"><img src="assets/ides/intellij.svg" alt="IntelliJ IDEA" width="32" height="32"/></a>
     <a href="https://www.jetbrains.com/datagrip/" target="_blank" rel="noreferrer"><img src="assets/ides/datagrip.svg" alt="DataGrip" width="32" height="32"/></a>
-    <a href="https://www.jetbrains.com/webstorm/" target="_blank" rel="noreferrer"><img src="assets/ides/webstorm.svg" alt="WebStorm" width="32" height="32"/></a>
     <a href="https://www.jetbrains.com/rider/" target="_blank" rel="noreferrer"><img src="assets/ides/rider.svg" alt="Rider" width="32" height="32"/></a>
   </p>
 
   <h3><i>others</i></h3>
   <p>
-    <a href="https://krita.org/" target="_blank" rel="noreferrer"><img src="assets/others/krita.svg" alt="Krita" width="32" height="32"/></a>
     <a href="https://obsproject.com/" target="_blank" rel="noreferrer"><img src="assets/others/obs-studio.png" alt="OBS Studio" width="32" height="32"/></a>
     <a href="https://www.blackmagicdesign.com/products/davinciresolve" target="_blank" rel="noreferrer"><img src="assets/others/davinci-resolve.png" alt="DaVinci Resolve" width="32" height="32"/></a>
     <a href="https://www.adobe.com/products/premiere.html" target="_blank" rel="noreferrer"><img src="assets/others/adobe-premiere-pro.png" alt="Adobe Premiere Pro" width="32" height="32"/></a>
